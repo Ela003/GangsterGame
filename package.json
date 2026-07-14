@@ -1,0 +1,25 @@
+{
+  "name": "neon-borough-game",
+  "version": "1.0.0",
+  "description": "Neon Borough - An original open-city crime-game sandbox",
+  "main": "game.js",
+  "scripts": {
+    "dev": "npx http-server -p 3000",
+    "build": "cp node_modules/@vercel/analytics/dist/index.mjs dist/analytics.mjs",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ela003/GangsterGame.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Ela003/GangsterGame/issues"
+  },
+  "homepage": "https://github.com/Ela003/GangsterGame#readme",
+  "dependencies": {
+    "@vercel/analytics": "^2.0.1"
+  }
+}
