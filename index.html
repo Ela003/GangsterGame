@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Neon Borough</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game-shell">
+      <canvas id="game" aria-label="Neon Borough game"></canvas>
+      <section class="hud" aria-live="polite">
+        <div class="brand">NEON <span>BOROUGH</span><small>ORIGINAL OPEN-CITY PROTOTYPE</small></div>
+        <div class="stats"><div><b id="cash">$2,450</b><span>CASH</span></div><div><b id="ammo">12 / 48</b><span>AMMO</span></div><div><b id="heat">☆☆☆☆☆</b><span>HEAT</span></div></div>
+        <div class="mission"><span class="label">CURRENT JOB</span><strong id="missionTitle">THE FIRST RUN</strong><p id="missionText">Walk to the gold marker near the old docks.</p></div>
+        <div class="help"><b>WASD / ARROWS</b> move & drive &nbsp; <b>E</b> enter/exit car &nbsp; <b>F</b> fire &nbsp; <b>R</b> reload &nbsp; <b>SPACE</b> handbrake</div>
+        <div class="message" id="message"></div>
+      </section>
+      <div class="start" id="start"><h1>NEON BOROUGH</h1><p>An original open-city crime-game sandbox.</p><button>PLAY</button><small>Use headphones for the best vibe — no external assets required.</small></div>
+    </main>
+    <script src="game.js"></script>
+  </body>
+</html>
